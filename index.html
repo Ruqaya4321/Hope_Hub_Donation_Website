@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1> Hope Hub</h1>
+    <p>Donate Items | Connect Locally | Help Community</p>
+</header>
+
+<nav>
+    <button onclick="showSection('home')">Home</button>
+    <button onclick="showSection('donate')">Donate Items</button>
+    <button onclick="showSection('request')">Request Items</button>
+    <button onclick="showSection('donationListings')">Available Items</button>
+    <button onclick="showSection('itemRequests')">Item Requests</button>
+</nav>
+
+<main>
+
+    <!-- Home Section -->
+    <section id="home" class="active">
+
+        <!-- ✅ Marquee Added -->
+        <marquee style="background:#fffae6; padding:10px; border-radius:10px; margin-bottom:10px;">
+            📢 Important: Please verify before sharing personal details | Help responsibly ❤️
+        </marquee>
+
+        <div class="hero">
+            <h2>Together, We Help Each Other!</h2>
+            <p>Donate books, clothes, food. People in need will contact you directly.</p>
+            <div class="cta-buttons">
+                <button class="btn-primary" onclick="showSection('donate')">Start Donating</button>
+                <button class="btn-secondary" onclick="showSection('request')">I Need Help</button>
+            </div>
+        </div>
+
+        <div class="how-it-works">
+            <h3>How It Works?</h3>
+            <div class="steps">
+                <div class="step">1. List your item</div>
+                <div class="step">2. Listing goes public</div>
+                <div class="step">3. Approve requests</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donate Form -->
+    <section id="donate" class="form-section">
+        <h2>List Item for Donation</h2>
+        <form id="donateForm">
+            <input type="text" id="donorName" placeholder="Your Name" required>
+            <input type="tel" id="donorPhone" placeholder="Phone Number" required>
+            <select id="itemType" required>
+                <option value="">Select Category</option>
+                <option>Books</option>
+                <option>Clothes</option>
+                <option>Dry Food</option>
+                <option>Other Items</option>
+            </select>
+            <input type="text" id="itemDetails" placeholder="Details (Quantity, Condition)" required>
+            <input type="text" id="location" placeholder="Pickup Location" required>
+            <input type="file" id="itemPhoto" accept="image/*">
+            <button type="submit" class="btn-primary">Post Listing</button>
+        </form>
+    </section>
+
+    <!-- Request Form -->
+    <section id="request" class="form-section">
+        <h2>Request Items You Need</h2>
+        <form id="requestForm">
+            <input type="text" id="reqName" placeholder="Your Name" required>
+            <input type="tel" id="reqPhone" placeholder="Your Phone" required>
+            <select id="reqType" required>
+                <option value="">What do you need?</option>
+                <option>Books</option>
+                <option>Clothes (Adult/Kids)</option>
+                <option>Food Ration</option>
+                <option>Other</option>
+            </select>
+            <textarea id="reqDetails" placeholder="Tell us your requirements"></textarea>
+            <button type="submit" class="btn-primary">Submit Request</button>
+        </form>
+    </section>
+
+    <!-- Available Items -->
+    <section id="donationListings">
+        <h2>Available Items for Donation</h2>
+        <div id="listingsContainer" class="gallery"></div>
+    </section>
+
+    <!-- Item Requests -->
+    <section id="itemRequests">
+        <h2>Item Requests</h2>
+        <div id="requestsContainer" class="gallery"></div>
+    </section>
+
+    <!-- ✅ Auth Section Added -->
+    <section id="auth" class="form-section">
+        <h2>Login / Register</h2>
+        <form id="authForm">
+            <input type="text" id="authName" placeholder="Your Name" required>
+            <input type="tel" id="authPhone" placeholder="Phone Number" required>
+
+            <select id="authType">
+                <option value="donor">Donor</option>
+                <option value="requester">Requester</option>
+            </select>
+
+            <button type="submit" class="btn-primary">Continue</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2026 FeelFree - Helping Community. Made with ❤️ for helping each other.</p>
+        <p>📞 Contact: +91-9103502987 | 📍 Srinager, Jammu & Kashmir</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
